@@ -1,0 +1,20 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+*.code-workspace
+.idea/
+
+# Obsidian
+# App state and personal UI preferences, not vault content.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/plugins/
+
+# Assistant-specific config and instructions — local only, never committed.
+.claude/
+CLAUDE.md
+CLAUDE.local.md
